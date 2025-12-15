@@ -1,0 +1,1 @@
+# Kumawat-Properties
